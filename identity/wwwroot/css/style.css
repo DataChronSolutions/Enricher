@@ -1,0 +1,410 @@
+@font-face {
+  font-family: "garamond-premier-pro-display";
+  src: url("garamond-premier-pro-display.woff2") format("woff2"), url("garamond-premier-pro-display.woff") format("woff"), url("garamond-premier-pro-display.otf") format("opentype");
+  font-style: normal;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "garamond-premier-pro-display";
+  src: url("garamond-premier-pro-display-medium.woff2") format("woff2"), url("garamond-premier-pro-display-medium.woff") format("woff"), url("garamond-premier-pro-display-medium.otf") format("opentype");
+
+  font-weight: 500;
+}
+
+html {
+  font-size: 65%;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale
+}
+
+body {
+  font-family: "Inter-UI";
+  color: #231F20;
+  font-size: 6.5pt;
+  line-height: 8pt;
+  margin: 0px;
+  font-weight: 100;
+}
+
+.navbar-brand {
+  display: inline-block;
+  padding-top: 0.3125rem;
+  margin-right: 1rem;
+  font-size: 1.6rem;
+  line-height: inherit;
+  white-space: nowrap;
+}
+
+.header {
+  background-color:#26437d;
+  padding: 6pt;
+}
+
+small {
+  font-size: 75%;
+}
+
+.logo {
+  display: inline-block;
+  height: 45px;
+}
+
+.justify {
+  display: table;
+  width: 100%;
+  height: 40px;
+}
+
+.justify .item {
+  display: table-cell;
+  height: 100%;
+  width: 25%;
+}
+
+h1.GaramondPremrPro {
+  font-size: 18pt;
+  font-family: "garamond-premier-pro-display";
+  font-weight: 200;
+  margin: 10px 0px;
+}
+
+h4.GaramondPremrPro {
+  /*  font-family: "garamond-premier-pro-display";*/
+  color: #AC8229;
+  font-size: 11pt;
+}
+
+sup {
+  font-size: 4pt;
+  margin-left: 2px;
+}
+
+.sup-breakup {
+  font-size: 4pt;
+  margin-left: -2px;
+}
+
+.text-muted {
+  color: #7a7a7a;
+}
+
+.font-medium {
+  font-weight: 400;
+  /* font-family:"Neue Haas Unica W01 Light";*/
+}
+
+.company-font {
+  line-height: .1rem;
+  font-size: 20px;
+}
+
+.float-right {
+  float: right;
+}
+
+.wrapper {
+  margin: 0px 10px 0;
+}
+
+.price-table {
+  margin: 0px 0px;
+}
+
+.price-table .list {
+  padding: 6px;
+}
+
+.details {
+  background-color: #f3f6f9;
+  padding: 1px;
+  margin: 8px 0;
+}
+
+.details-2 {
+  margin: 8px 0;
+}
+
+.details .item {
+  padding: 0px;
+}
+
+.white-box {
+  border-top: 1pt solid #EEE3CC;
+  border-bottom: 1pt solid #EEE3CC;
+  background-color: #fff;
+  padding: 3px 6px 6px;
+  height: 100%;
+}
+
+.white-box p,
+.white-box h3 {
+  margin: 0px 0px 0px 0px;
+}
+
+.list {
+  margin: 0px;
+  padding: 0px;
+}
+
+.list li {
+  border-bottom: 1px solid #EEE3CC;
+  list-style: none;
+  padding: 4px;
+}
+
+.price {
+  color: #AC8229;
+  font-size: 14pt;
+  font-weight: 100;
+  font-family: garamond-premier-pro, adobe-garamond-pro, "Times New Roman", Times, serif;
+}
+
+.price sup {
+  font-size: 50%;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.footer {
+  /*border-top: 1px solid #ccc;*/
+  padding-top: 4px;
+  margin-top: 0px;
+  font-size: 5pt;
+}
+
+.page-footer {
+  font-size: .7rem;
+  margin: 0px 0px;
+  /*text-align: center;*/
+}
+
+.page-footer p {
+  margin: 0px;
+}
+
+.footer p {
+  margin: 0px 0px 0px 0px;
+  line-height: 8px;
+}
+
+.contact {
+  margin: 10px 0px 0;
+  font-size: 6pt;
+  /*text-align: center;*/
+  padding: 2px 0 0;
+  /*border: 1px solid #EEE3CC;*/
+  /*border-radius: 4px;*/
+}
+
+.contact h5 {
+  font-weight: normal;
+}
+
+.contact h4,
+.contact h5,
+.contact p {
+  margin: 0px 0px 4px 0px;
+}
+
+.contact p.email-txt {
+  color: #AC8229;
+}
+
+.get-started {
+  color: #AC8229;
+}
+
+.rm-info {
+  font-size: 8pt;
+}
+
+.footer-txt-spacing {
+  padding: 5px 0px 0;
+}
+
+.pricing-table-data {
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+
+.wrapper-pricing-data {
+  /* background: #F8F3E9;*/
+  padding: 10px 0 0;
+  margin: 10px 10px 0;
+}
+
+/*.wrapper-pricing-data-limitation {
+  !* background: #F8F3E9;*!
+  page-break-inside: avoid;
+}*/
+
+.pricing-table-data h4 {
+  padding: 0px;
+  margin: 0px 0 8px;
+  font-weight: 600;
+}
+
+.pricing-table-data table {
+  margin: 0px;
+  padding: 0px;
+}
+
+.pricing-table-data tr th.standard-plan-heading {
+  background: #f7e3b9;
+  text-align: center;
+}
+
+.pricing-table-data tr th.platinum-plan-heading {
+  background: #e9c16f;
+  text-align: center;
+}
+
+.pricing-table-data tr td {
+  border-bottom: 1pt solid #EEE3CC;
+  padding: 4px 4px;
+  text-align: left;
+}
+
+.pricing-table-data tr.highlight td {
+  background-color: #d6dae1;
+  font-weight: 400;
+}
+
+.pricing-table-data tr td.price {
+  color: #AC8229;
+  font-size: 6.5pt;
+  font-weight: bold;
+}
+
+.pricing-table-data tr td.standard-plan {
+  background: #F8F3E9;
+}
+
+.pricing-table-data tr td.platinum-plan,
+.pricing-table-data tr th.platinum-plan {
+  background: #f7dda6;
+}
+
+.large-font {
+  /* color: #AC8229;*/
+  font-size: 10pt;
+  font-weight: bold;
+}
+
+.features-container {
+  margin-top: 0px;
+  margin-bottom: 5px;
+  line-height: normal;
+  /* border: 1pt solid rgba(148, 114, 0, .2);*/
+  /*padding: 4px 8px;*/
+  /*color: rgb(148, 114, 0)*/;
+  font-size: 5.5pt;
+}
+
+.features-container strong {
+  font-weight: normal;
+}
+
+.features-container p {
+  margin: 2px 0 0;
+  /*color: #525659;*/
+  font-size: 5.5pt;
+}
+
+.features-wrapper {
+  margin: 0px 10px 0;
+  padding: 0 0 0px 0;
+  background-color: #F8F3E9;
+}
+
+.features-wrapper .wrapper-pricing-data-limitation {
+  margin: 0px 10px 0;
+}
+
+.pricing-table-data tr td.text-right {
+  text-align: right;
+}
+
+.header {
+  height: 60px;
+}
+
+.header-space {
+  /* height: 60px;
+  margin-bottom: 20px; */
+}
+
+.footer,
+.footer-space {
+  height: 40px;
+}
+
+.header {
+  /* position: fixed; */
+  top: 0;
+  width: 100%;
+}
+
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 13px;
+  right: 13px;
+}
+
+@page {
+  margin: 2mm
+}
+
+.watermark {
+  color: #b0b0b0;
+  height: 100px;
+  opacity: 0.6;
+  position: absolute;
+  z-index: 1;
+  left: 15%;
+  top: 20%;
+  line-height: normal;
+  align-content: center;
+  text-align: center;
+  font-size: 36pt;
+  -webkit-transform: rotate(-45deg);
+  -ms-transform: rotate(-45deg);
+  transform: rotate(-45deg);
+  position: fixed;
+  /*font-family: 'Helvetica Neue', 'Helvetica', Helvetica, Arial, sans-serif;*/
+}
+
+.sub-txt {
+  font-size: 20pt;
+}
+
+.border-line {
+  border-top: 1px solid #b0b0b0;
+  margin: 10px 0 0;
+}
+
+.text-muted {
+  color: #525659;
+}
+
+.housing-logo {
+  margin: 0 0 0 2px
+}
+
+tr.after-page-break {
+  page-break-after: always !important;
+}
+tr.before-page-break {
+  page-break-before: always !important;
+}
+@media print {
+  tr.before-page-break  { display: grid;  page-break-before: always !important; }
+  tr.after-page-break  {  display: grid;  page-break-after: always !important; }
+  .mr-101 {
+    margin-top: 80px !important;
+  }
+}

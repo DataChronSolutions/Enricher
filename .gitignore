@@ -1,0 +1,81 @@
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# .NET
+*.dll
+*.exe
+*.pdb
+*.deps.json
+*.runtimeconfig.json
+*.runtimeconfig.dev.json
+*.staticwebassets.endpoints.json
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+
+# Published output
+Enricher.Api
+Enricher.App
+Enricher.BAL
+Enricher.Core
+Enricher.Infra
+Enricher.Worker
+Cavu.Web
+
+# Runtime native libraries
+runtimes/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+.env.production
+
+# Certificates and keys
+*.pfx
+*.json
+keys/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Frontend build output
+frontend/chunk-*.js
+frontend/main-*.js
+frontend/styles-*.css
+frontend/scripts-*.js
+frontend/polyfills-*.js
+frontend/release-info.txt
+
+# Identity build output
+identity/release-info.txt
+identity/wwwroot/lib/
+
+# Worker build output
+worker/release-info.txt
